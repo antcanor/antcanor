@@ -23,6 +23,9 @@ Soy estudiante de tercer curso de Ingeniería Informática en la [Universidad de
 **[Calendario Murcia Running](https://github.com/antcanor/Calendario-Carreras)** — [![Scraper Status](https://github.com/antcanor/Calendario-Carreras/actions/workflows/actualizar.yml/badge.svg)](https://github.com/antcanor/Calendario-Carreras/actions)
 Agregador automatizado de carreras: scrapers en Python ejecutados periódicamente con GitHub Actions, datos en una base de datos Turso y frontend en Astro desplegado en Vercel. ➡️ **[Demo en vivo](https://carreras-murcia.vercel.app/)**
 
+**[CETA](https://usoceta.es)** — ![Estado: En producción](https://img.shields.io/badge/Estado-En%20producción-brightgreen)
+SaaS de gestión de tareas, plazos y rentabilidad para asesorías fiscales, contables y laborales. Cada asesoría tiene su propio espacio, y la app genera sola las obligaciones de cada cliente (303, 111, 200, nóminas…) según su perfil fiscal y el calendario de la AEAT. Incluye registro de horas y coste por cliente frente a honorarios. NestJS, Kysely, PostgreSQL 17 con Row Level Security para aislar a cada asesoría, Angular, login con Microsoft/Google (OIDC) y despliegue con Docker y Coolify. Piloto en una asesoría real de 4 personas y unos 100 clientes. ➡️ **[Web](https://usoceta.es)**
+
 **App de gestión para academia de música** — Node.js, Express, Sequelize, MySQL, Angular
 Plataforma full-stack para gestionar matrículas, horarios de clases y recibos SEPA.
 
